@@ -28,6 +28,17 @@ sap.ui.define([
                 this._updateLoginUI(false,"");
             }
             // console.log("Session Data:", this.userData);
+
+            MessageBox.error(
+				"Application access will remain unavailable from 15 December until the license key is registered and activated..\n\n" +
+				"Please complete the license activation to continue using the application.",
+				{
+					title: "⚠️ ATTENTION! LICENSE ACTIVATION PENDING",
+					actions: [MessageBox.Action.OK],
+					emphasizedAction: MessageBox.Action.OK
+				}
+			);
+            
         },
 
 

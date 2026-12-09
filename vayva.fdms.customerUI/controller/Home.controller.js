@@ -124,6 +124,8 @@ _removeBatchAutoFocus: function () {
 
 
 		OnInitCall: async function () {
+			
+
 
 			this.getView().setModel(
 				new JSONModel({
@@ -215,6 +217,15 @@ try {
 			this.checkDefaultPincodetoOpenDialog();
 			this.fnResetButtons()
 
+			MessageBox.error(
+				"Application access will remain unavailable from 15 December until the license key is registered and activated..\n\n" +
+				"Please complete the license activation to continue using the application.",
+				{
+					title: "⚠️ ATTENTION! LICENSE ACTIVATION PENDING",
+					actions: [MessageBox.Action.OK],
+					emphasizedAction: MessageBox.Action.OK
+				}
+			);
 
 		},
 		checkDefaultPincodetoOpenDialog: function () {
