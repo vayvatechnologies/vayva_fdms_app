@@ -17,8 +17,8 @@ const cookieParser = require("cookie-parser");
 
 const cors = require("cors");
 const allowedOrigins = [
-    "https://vayva-fdms.onrender.com",
-    "https://vayva-fdms.onrender.com/",
+    "https://vayva-fdms-app.onrender.com",
+    "https://vayva-fdms-app.onrender.com/",
     "http://localhost:3000",
     "http://localhost:3000/"
 ];
